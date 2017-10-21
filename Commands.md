@@ -3,7 +3,6 @@ Welcome to the IRCBot-SimpleBot wiki!
 Commands start with ':'!
 
 # Commands List
-===============
 * test
 * version
 * fortune
@@ -22,10 +21,8 @@ Commands start with ':'!
 * exit
 
 # Introduction
-==============
 
 ## User's Commands
-------------------
 * fortune ==> Show a fortune!
 * echo <msg> ==> Let bot say what u want to say.
 * time:
@@ -51,3 +48,6 @@ Commands start with ':'!
 ## Admin's Commands (Admin password is in the {BotFolder}/module/base.py}
 * sh ==> Run the commands on the host.
 * exit ==> See u next time!
+
+## Test
+* test ==> test
