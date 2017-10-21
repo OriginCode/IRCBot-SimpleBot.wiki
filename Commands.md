@@ -2,7 +2,7 @@ Welcome to the IRCBot-SimpleBot wiki!
 
 Commands start with ':'!
 
-# Commands List
+# Command List
 * test
 * version
 * fortune
@@ -22,7 +22,7 @@ Commands start with ':'!
 
 # Introduction
 
-## User's Commands
+## Users' Commands
 * fortune ==> Show a fortune!
 * echo \<msg\> ==> Let bot say what u want to say.
 * time:
